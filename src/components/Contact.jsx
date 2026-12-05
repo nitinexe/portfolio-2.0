@@ -71,7 +71,7 @@ export default function Contact() {
               </p>
 
               <p className="break-all text-base text-white transition-colors group-hover:text-[#b9ff70] sm:text-xl md:text-2xl">
-                hello@nitinexe.com
+                nitinvishwakarma1076@gmail.com
               </p>
             </div>
           </div>
